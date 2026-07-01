@@ -18,9 +18,9 @@ A motivação teórica segue Bems, Caselli, Grigoli e Gruss, *Expectations' anch
 
 **Três métricas** (calculadas em janela móvel de 730 dias):
 
-1. **Desvio da meta** — RMSE do desvio da expectativa longa em relação à meta de inflação. Versão assimétrica: penaliza apenas desvios *acima* da meta, refletindo que no Brasil o risco relevante quase sempre foi de inflação alta.
+1. **Desvio da meta** — RMSE do desvio da expectativa longa em relação à meta de inflação. Versão assimétrica: penaliza apenas desvios *acima* da meta, refletindo que no Brasil o risco relevante quase sempre foi de inflação alta. No codigo expectativas_4anos_meta_esperada inclui a comparação com a meta esperada dado o conjunto de informação disponivel em cada dia em contraste com o codigo original que usa a meta vigente no momento da previsão.
 2. **Variabilidade temporal** — RMSE das revisões da expectativa, capturando o quanto os agentes mudam de opinião ao longo do tempo.
-3. **Dispersão cross-section** — RMSE do desvio padrão entre analistas em cada ponto, medindo o grau de discordância.
+3. **Dispersão cross-section** — RMSE do desvio padrão entre analistas em cada ponto, medindo o grau de discordância. 
 
 **Índice consolidado (PCA).** As três métricas são padronizadas e combinadas via análise de componentes principais. O primeiro componente (PC1) é usado como índice de ancoragem. Valores acima de zero indicam expectativas mais desancoradas.
 
